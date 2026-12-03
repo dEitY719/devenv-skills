@@ -4,6 +4,7 @@ description: >-
   Detect a project's stack and generate a Makefile with help/build/run/clear.
   Use for /devenv:makefile-gen, /devenv-makefile-gen, "이 프로젝트에 Makefile
   만들어줘", "generate a Makefile for this project". Dry-run unless --apply.
+disable-model-invocation: true
 allowed-tools: Bash, Read, Write
 license: MIT
 compatibility:

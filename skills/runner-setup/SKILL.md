@@ -7,6 +7,7 @@ description: >-
   /devenv:runner-setup, /devenv-runner-setup, "셀프호스티드 러너 등록", "CI 가
   runner 없어서 실패", "set up a self-hosted runner". Workflow edits dry-run
   unless --apply.
+disable-model-invocation: true
 allowed-tools: Bash, Read
 license: MIT
 compatibility:

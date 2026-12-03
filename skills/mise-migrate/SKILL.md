@@ -5,6 +5,7 @@ description: >-
   structure. Use for /devenv:mise-migrate, /devenv-mise-migrate, "예전 파이썬
   venv 프로젝트를 mise+uv 로 전환", "migrate this venv project to mise".
   Python-venv projects only.
+disable-model-invocation: true
 allowed-tools: Bash, Read, Edit, Write, Grep
 license: MIT
 metadata:
