@@ -5,6 +5,7 @@ description: >-
   "/devenv:symlink-manager", "/devenv-symlink-manager", or when users
   request to manage config files with symbolic links, organize dotfiles, or
   set up configuration management.
+disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, Write, Edit, Bash
 license: MIT
 metadata:

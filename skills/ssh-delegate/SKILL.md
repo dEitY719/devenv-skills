@@ -5,6 +5,7 @@ description: >-
   ssh-copy-id. Use for /devenv:ssh-delegate, /devenv-ssh-delegate, "이 호스트에
   키 위임 표준화", "ssh-copy-id 한 거 매니페스트로 관리", "어떤 서버에 접근
   가능한지", "delegate ssh access", "revoke ssh key from host".
+disable-model-invocation: true
 allowed-tools: Bash, Read, Grep
 license: MIT
 compatibility:
